@@ -1,0 +1,52 @@
+{
+  "pedido": {
+    "id_pedido": 5001,
+    "data_pedido": "2026-04-14",
+    "status": "Em transporte",
+    "valor_total": 299.70,
+    "peso_kg": 2.5,
+    "status_fragil": true,
+    "valor_declarado": 299.70,
+
+    "cliente": {
+      "id_cliente": 101,
+      "nome": "Pedro Bosso",
+      "email": "pedro@email.com",
+      "telefone": "(19) 99999-9999",
+      "ativo": true,
+
+      "endereco_entrega": {
+        "rua": "Rua das Flores",
+        "numero": 123,
+        "bairro": "Centro",
+        "cidade": "Campinas",
+        "estado": "SP",
+        "cep": "13000-000",
+        "pais": "Brasil"
+      }
+    },
+
+    "itens": [
+      {
+        "produto": "Camiseta",
+        "quantidade": 2,
+        "preco_unitario": 49.90,
+        "peso_unitario": 0.3
+      },
+      {
+        "produto": "Tênis",
+        "quantidade": 1,
+        "preco_unitario": 199.90,
+        "peso_unitario": 1.9
+      }
+    ],
+
+    "logistica": {
+      "transportadora": "Correios",
+      "codigo_rastreio": "BR123456789",
+      "prazo_entrega_dias": 5,
+      "frete": 25.00,
+      "entregue": false
+    }
+  }
+}
